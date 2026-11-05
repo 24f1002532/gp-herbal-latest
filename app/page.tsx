@@ -83,7 +83,6 @@ export default function Home() {
         <div className="relative mx-auto max-w-6xl px-5">
           <div className="text-center">
             <h2 id="pack-h" className="font-display text-[1.8rem] md:text-5xl text-brown leading-tight">Behind the packing table</h2>
-            <p className="mx-auto mt-3 max-w-md text-ink/85">Real orders, wrapped and sealed by hand.</p>
           </div>
           <ul className="mt-12 md:mt-16 grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-12 md:gap-x-9 items-end">
             {packShapes.map((f, i) => {

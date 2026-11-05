@@ -121,7 +121,47 @@ function BeautyArt() {
   </>);
 }
 
-const map = { creams: CreamArt, "face-washes": FaceWashArt, "face-packs": FacePackArt, shampoos: ShampooArt, "hair-care": ShampooArt, soaps: SoapArt, "facial-kits": KitArt, "beauty-essentials": BeautyArt, "sun-care": BeautyArt, oils: BeautyArt } as const;
+function GelArt() {
+  return (<>
+    <Shadow rx={60} />
+    <Sprig x={22} y={140} r={-40} s={0.9} /><Sprig x={136} y={150} r={-140} c="#C58971" s={0.8} />
+    <ellipse cx="56" cy="154" rx="26" ry="9" fill="#2B2B2B" {...S} /><path d="M32 154V146Q32 138 56 138Q80 138 80 146V154" fill="#4A3B35" {...S} />
+    <path d="M70 84H150V152Q150 172 130 172H90Q70 172 70 152Z" fill="#FFB84D" {...S} />
+    <ellipse cx="110" cy="84" rx="40" ry="11" fill="#FFD77A" {...S} />
+    <path d="M86 78c8-6 14 4 22-2s14 2 20-2" stroke="#60312B" strokeWidth="2.4" fill="none" strokeLinecap="round" />
+    <path d="M82 108c0 16 4 28 10 36" stroke="#FFF8EE" strokeWidth="5" strokeLinecap="round" opacity=".6" />
+    <circle cx="124" cy="120" r="5" fill="#FFF8EE" opacity=".7" /><circle cx="108" cy="140" r="3.5" fill="#FFF8EE" opacity=".7" />
+    <Spark x={166} y={50} /><Spark x={38} y={60} s={6} c="#4C651E" />
+  </>);
+}
+function SerumArt() {
+  return (<>
+    <Shadow rx={54} />
+    <Sprig x={20} y={150} r={-45} s={0.9} />
+    <path d="M70 92Q70 84 78 84H110Q118 84 118 92V162Q118 172 108 172H80Q70 172 70 162Z" fill="#FFB84D" {...S} />
+    <rect x="76" y="56" width="36" height="30" rx="6" fill="#FFF8EE" {...S} />
+    <path d="M84 56V40Q84 32 94 32Q104 32 104 40V56" fill="#D9BFB3" {...S} />
+    <path d="M78 112H110M78 128H110" stroke="#FFF8EE" strokeWidth="3" strokeLinecap="round" opacity=".7" />
+    <path d="M150 74c9 14 12 22 0 30c-12-8-9-16 0-30Z" fill="#FA9EAD" {...S} />
+    <path d="M168 120c6 9 8 14 0 20c-8-6-6-11 0-20Z" fill="#FE5871" {...S} strokeWidth={2.4} />
+    <Flower x={150} y={150} s={0.8} /><Spark x={42} y={64} /><Spark x={168} y={44} s={6} c="#4C651E" />
+  </>);
+}
+function BodyArt() {
+  return (<>
+    <Shadow rx={52} />
+    <Sprig x={22} y={146} r={-45} s={0.9} /><Sprig x={140} y={148} r={-140} c="#C58971" s={0.8} />
+    <path d="M66 74H122Q130 74 130 84V160Q130 172 118 172H70Q58 172 58 160V84Q58 74 66 74Z" fill="#4C651E" {...S} />
+    <path d="M70 54H118V74H70Z" fill="#FFF8EE" {...S} />
+    <path d="M82 54V38Q82 30 92 30H128" fill="none" {...S} /><path d="M82 54V38Q82 30 92 30H128" stroke="#D9BFB3" strokeWidth="4" fill="none" strokeLinecap="round" />
+    <rect x="68" y="102" width="52" height="42" rx="8" fill="#FFF8EE" {...S} />
+    <path d="M82 134c0-12 12-18 24-12c0 12-10 20-24 12Z" fill="#FE5871" stroke="#60312B" strokeWidth="2" strokeLinejoin="round" />
+    <Bubble x={158} y={70} r={14} /><Bubble x={172} y={104} r={8} /><Bubble x={40} y={78} r={10} /><Bubble x={154} y={44} r={6} />
+    <Spark x={30} y={44} />
+  </>);
+}
+
+const map = { creams: CreamArt, "face-washes": FaceWashArt, "face-packs": FacePackArt, shampoos: ShampooArt, "hair-care": ShampooArt, soaps: SoapArt, "facial-kits": KitArt, "beauty-essentials": BeautyArt, "sun-care": BeautyArt, oils: BeautyArt, "face-gels": GelArt, serums: SerumArt, "body-care": BodyArt } as const;
 export const hasIllustration = (slug?: string): slug is keyof typeof map => !!slug && slug in map;
 export default function Illustration({ slug }: { slug: keyof typeof map }) {
   const Art = map[slug];

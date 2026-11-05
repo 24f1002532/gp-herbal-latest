@@ -57,12 +57,9 @@ export default function Reviews() {
       <Heart className="float absolute right-[8%] bottom-16 w-9 hidden md:block [animation-delay:-1s]" />
 
       <div className="mx-auto max-w-6xl px-4 relative">
-        <p className="text-leaf text-sm font-semibold text-center">Customer notes</p>
         <h2 id="reviews-h" className="font-display text-[2rem] sm:text-4xl md:text-5xl text-brick text-center mt-2 leading-tight">
           kind reviews, <span className="font-script text-leaf text-[2.6rem] md:text-6xl">we've got.</span>
         </h2>
-        <p className="mt-3 text-center max-w-md mx-auto text-ink/80">Straight from our WhatsApp inbox.</p>
-
         <div className="spin-slow absolute -right-1 top-0 hidden lg:block w-24 h-24" aria-hidden>
           <svg viewBox="0 0 100 100"><defs><path id="rv" d="M50 50m-36 0a36 36 0 1 1 72 0a36 36 0 1 1-72 0" /></defs>
             <circle cx="50" cy="50" r="48" fill="#2E5A22" stroke="#F9F4EB" strokeWidth="2" />

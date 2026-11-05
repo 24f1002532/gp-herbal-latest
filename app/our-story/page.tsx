@@ -31,7 +31,7 @@ export default function Story() {
       </section>
 
       <section className="mx-auto max-w-5xl px-4 py-12 md:py-16">
-        <h2 className="font-display text-[1.7rem] md:text-4xl text-brown text-center md:text-left">How it all comes together</h2>
+        <h2 className="font-display text-[1.7rem] md:text-4xl text-brown text-center md:text-left">How it all comes together :</h2>
         <ol className="mt-6 md:mt-8 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
           {steps.map(([t, d], i) => (
             <li key={t} className="rounded-[1.25rem] sm:rounded-[1.5rem] bg-white/70 border-2 border-beige p-4 sm:p-5 paper-edge">
