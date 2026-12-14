@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import { Fraunces, DM_Sans, Pinyon_Script } from "next/font/google";
 import "./globals.css";
@@ -14,6 +15,9 @@ export const metadata: Metadata = {
   ...(BRAND.siteUrl ? { metadataBase: new URL(BRAND.siteUrl) } : {}),
   title: { default: `${BRAND.name} | Herbal personal care`, template: `%s | ${BRAND.name}` },
   description: "Handmade herbal soaps, shampoos, face packs, facial kits, oils, creams and more, made at home in Abohar, Punjab by GP Herbal Homemade Products.",
+  verification: {
+    google: "tLpRtjMZE5Gk4guuJAalJtSqKn5qV3iIDQS-Ha1TZws",
+  },
   openGraph: { title: BRAND.name, description: "Pure herbs, gentle hands. Handmade herbal personal care from Abohar, Punjab.", type: "website", siteName: BRAND.name },
 };
 
