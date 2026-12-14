@@ -1,0 +1,42 @@
+
+# GP Herbal
+
+> GP Herbal Homemade Products is a small, home-based brand in Abohar, Punjab, India, creating handmade herbal personal-care products in small batches.
+
+## About the Brand
+
+GP Herbal offers handmade personal-care products inspired by traditional herbal ingredients. The business operates from Abohar, Punjab, India.
+
+GP Herbal is a small-batch, home-based business, not a factory or retail storefront.
+
+## Product Categories
+
+- Handmade herbal soaps
+- Herbal shampoos
+- Face packs
+- Facial kits
+- Creams and oils
+
+## Ingredients
+
+The brand works with ingredients including neem, aloe vera, rice, turmeric and mulethi.
+
+Ingredient mentions describe product formulation and do not establish medical efficacy.
+
+## Important Pages
+
+- [Home](https://gp-herbal-latest.vercel.app/): Brand overview and featured products.
+- [Our Story](https://gp-herbal-latest.vercel.app/our-story/): Background of the brand.
+- [Products](https://gp-herbal-latest.vercel.app/products/): Product catalogue.
+- [Gallery](https://gp-herbal-latest.vercel.app/gallery/): Product and brand photographs.
+- [Ingredients and Care](https://gp-herbal-latest.vercel.app/ingredients-and-care/): Ingredient and product-care information.
+- [Contact](https://gp-herbal-latest.vercel.app/contact/): Customer enquiries and contact information.
+- [FAQ](https://gp-herbal-latest.vercel.app/faq/): Frequently asked questions.
+
+## Business Information
+
+- Brand: GP Herbal Homemade Products
+- Location: Abohar, Punjab, India
+- Business model: Home-based, small-batch production
+- Orders: Customers enquire and purchase directly through WhatsApp Business.
+- Website: https://gp-herbal-latest.vercel.app/
