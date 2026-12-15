@@ -65,7 +65,7 @@ export default function Hero() {
         {/* words */}
         <div className="relative text-center md:text-left">
           <p className="inline-flex items-center gap-3 text-[.72rem] sm:text-sm font-semibold uppercase tracking-[.22em] text-olive">
-            GP Herbal Homemade Products · Abohar, Punjab
+            GP Herbal Homemade Products
           </p>
           <h1 className="mt-4 font-display font-light text-[2.6rem] sm:text-6xl lg:text-7xl text-brick leading-[1.05]">
             <span className="relative inline-block font-script text-leaf text-[3.4rem] sm:text-7xl lg:text-8xl align-baseline">
