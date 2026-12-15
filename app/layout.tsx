@@ -58,10 +58,10 @@ export const metadata: Metadata = {
       "Pure herbs, gentle hands. Discover handmade herbal personal care products from Abohar, Punjab.",
     images: [
       {
-        url: "/og-image.jpg",
-        width: 1200,
-        height: 630,
-        alt: "GP Herbal Homemade Products",
+        url: "/images/logo.webp",
+        width: 1119,
+        height: 708,
+        alt: "GP Herbal Homemade Products logo",
       },
     ],
   },
@@ -71,7 +71,7 @@ export const metadata: Metadata = {
     title: `${BRAND.name} | Herbal Personal Care`,
     description:
       "Handmade herbal personal care products from Abohar, Punjab.",
-    images: ["/og-image.jpg"],
+    images: ["/images/logo.webp"],
   },
 
   robots: {
