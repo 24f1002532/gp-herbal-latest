@@ -63,14 +63,6 @@ export const metadata: Metadata = {
     siteName: "GP Herbal Homemade Products",
     type: "website",
     locale: "en_IN",
-    images: [
-      {
-        url: "/images/logo.webp",
-        width: 1119,
-        height: 708,
-        alt: "GP Herbal Homemade Products logo",
-      },
-    ],
   },
 };
 
@@ -98,7 +90,7 @@ export default function Home() {
           <div className="md:col-span-7 relative md:pl-8 lg:pl-16 text-left">
             <p className="inline-flex items-center gap-1 md:gap-1.5 text-[.72rem] md:text-base text-leaf font-semibold"><MapPin className="h-3 w-3 md:h-4 md:w-4" aria-hidden /> Abohar, Punjab</p>
             <h2 id="about-h" className="font-display text-[1.2rem] min-[420px]:text-[1.35rem] sm:text-3xl md:text-5xl text-brown mt-1 md:mt-2 leading-[1.12] md:leading-[1.1]">One woman, one kitchen & a pantry full of herbs.</h2>
-            <p className="mt-2.5 md:mt-5 text-[.8rem] leading-snug sm:text-base md:text-lg max-w-xl">GP Herbal is a home-run herbal personal care business led by Isha Setia in Abohar, Punjab. Each product is made in small batches at home.</p>
+            <p className="mt-2.5 md:mt-5 max-w-xl text-[.8rem] leading-snug sm:text-[.95rem] md:text-base text-ink/85">GP Herbal is a home-run herbal personal care business led by Isha Setia in Abohar, Punjab. Each product is made in small batches at home.</p>
             <p className="mt-2 md:mt-4 max-w-xl text-[.72rem] leading-snug sm:text-[.95rem] md:text-base text-ink/85">From soaps and shampoos to face packs, she makes and packs each product herself, using ingredients such as neem, aloe vera, rice, turmeric and mulethi. It's a home-run business built around products she enjoys making and sharing with others.</p>
             <Link href="/our-story/" className="btn btn-olive mt-4 md:mt-8 max-md:!min-h-9 max-md:!px-4 max-md:!py-1.5 max-md:text-[.8rem]">Read her story <ArrowRight size={16} aria-hidden /></Link>
           </div>

@@ -33,7 +33,7 @@ export default function Footer() {
       <div className="text-center pb-8 px-4">
         <p className="font-script text-3xl md:text-4xl text-blush leading-none">
           created by{" "}
-          <a href="/plum-designs.html" target="_blank" rel="noopener" className="text-cream underline decoration-blush/60 decoration-2 underline-offset-[6px] hover:text-blush transition-colors">Plum Designs</a>
+          <a href="/plum-designs/" target="_blank" rel="noopener" className="text-cream underline decoration-blush/60 decoration-2 underline-offset-[6px] hover:text-blush transition-colors">Plum Designs</a>
         </p>
         <p className="mt-4 text-sm text-cream/70">© {new Date().getFullYear()} {BRAND.name}</p>
       </div>

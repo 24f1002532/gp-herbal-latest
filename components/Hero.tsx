@@ -74,9 +74,9 @@ export default function Hero() {
             </span>{" "}essentials for <span className="italic text-olive">every day</span>
           </h1>
           <Arrow className="hidden md:block w-40 mt-4 ml-24" />
-          <div className="mt-8 flex flex-wrap justify-center md:justify-start gap-3.5">
-            <Link href="/products/" className="btn btn-olive btn-lg group !pr-2.5">Explore the range <span className="grid h-9 w-9 place-items-center rounded-full bg-cream/20 transition-transform duration-300 group-hover:translate-x-1"><ArrowRight size={18} aria-hidden /></span></Link>
-            <Link href="/our-story/" className="btn btn-line btn-lg">Our story</Link>
+          <div className="mt-6 md:mt-8 flex flex-nowrap items-center justify-center md:justify-start gap-2.5 md:gap-3.5">
+            <Link href="/products/" className="btn btn-olive btn-lg group !pr-1.5 md:!pr-2.5 max-md:!min-h-11 max-md:!pl-4 max-md:!gap-2 max-md:!text-[.85rem] whitespace-nowrap">Explore the range <span className="grid h-7 w-7 md:h-9 md:w-9 place-items-center rounded-full bg-cream/20 transition-transform duration-300 group-hover:translate-x-1"><ArrowRight className="h-4 w-4 md:h-[18px] md:w-[18px]" aria-hidden /></span></Link>
+            <Link href="/our-story/" className="btn btn-line btn-lg max-md:!min-h-11 max-md:!px-4 max-md:!text-[.85rem] whitespace-nowrap">Our story</Link>
           </div>
         </div>
 
